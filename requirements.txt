@@ -393,16 +393,12 @@ typing-extensions==4.16.0
     #   altair
     #   anyio
     #   fastapi
-    #   icalendar
     #   opentelemetry-api
     #   pandera
-    #   psycopg
     #   pydantic
     #   pydantic-core
     #   python-pptx
-    #   referencing
     #   sqlalchemy
-    #   starlette
     #   streamlit
     #   torch
     #   typeguard
