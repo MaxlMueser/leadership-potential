@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data: only data/dummy/ (technical dummy data, is_dummy=true) is versioned
+data/raw/
+data/processed/
+data/interim/
+
+# Models and runs. Leading slash: otherwise src/lp/models/ would be ignored too
+/models/
+model_bundle/
+model_bundle_*/
+*.joblib
+*.zip
+*.db
+mlruns/
+reports/tmp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Thesis build output (also covered by build/, listed for clarity)
+thesis/build/
+
+# Personal Claude Code settings
+.claude/settings.local.json
